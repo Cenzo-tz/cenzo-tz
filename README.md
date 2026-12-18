@@ -6,6 +6,8 @@ I'm especially interested in bot tooling, APIs, and making complicated Discord/B
 
 ## 🚀 Featured projects
 
+- **[BdfdAPI](https://github.com/Cenzo-tz/bdfdapi)** — Free API for BDFD developers: welcome/rank/leaderboard cards, captcha, transcripts, reminders. No API key. Live at [bdfdapi.xyz](https://bdfdapi.xyz) (25,000+ requests served).
+
 - **[BDFD-HTTP-Guide](https://github.com/Cenzo-tz/BDFD-HTTP-Guide)** — A complete, free guide to BDFD `$http` functions, with practical examples.
 - **[Bdfd-ticket-system-](https://github.com/Cenzo-tz/Bdfd-ticket-system-)** — An advanced Discord ticket system built with three custom buttons.
 
