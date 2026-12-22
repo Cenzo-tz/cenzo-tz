@@ -42,6 +42,18 @@ Currently building **cenzojs**, a BDScript-like language for discord.js.
 
 </div>
 
+## At a glance
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cenzo-metrics-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/cenzo-metrics-light.svg" />
+  <img alt="Cenzo GitHub metrics" src="assets/cenzo-metrics-light.svg" />
+</picture>
+
+</div>
+
 ## Find me
 
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cenzo@bdfdapi.xyz)
