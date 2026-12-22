@@ -1,6 +1,12 @@
-# Hey, I'm Cenzo
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=140&section=header&text=Cenzo&fontSize=54&fontColor=111213&animation=fadeIn&fontAlignY=38" width="100%" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Building+BdfdAPI;Discord+bots+%26+BDFD+tools;Building+cenzojs)](https://www.bdfdapi.xyz)
 
 I build Discord bots and tools for Bot Designer for Discord (BDFD) developers, mostly with JavaScript and TypeScript.
+
+</div>
 
 ## Featured projects
 
@@ -21,10 +27,24 @@ Currently building **cenzojs**, a BDScript-like language for discord.js.
 
 ## GitHub stats
 
+<div align="center">
+
 ![](https://github-readme-stats.shion.dev/api?username=Cenzo-tz&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Cenzo-tz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Cenzo-tz&theme=react-dark&hide_border=true&area=true&color=00e5ff&line=00e5ff&point=ffffff)](https://github.com/Cenzo-tz)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cenzo-tz/cenzo-tz/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cenzo-tz/cenzo-tz/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Cenzo-tz/cenzo-tz/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
 
 ## Find me
 
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:cenzo@bdfdapi.xyz)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/cenzo.pvt)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=00E5FF&height=100&section=footer&animation=fadeIn" width="100%" />
